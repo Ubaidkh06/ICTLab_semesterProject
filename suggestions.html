@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Suggestions</title>
+
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <div class="nav">
+            <a href="index2.html">Timezone Converter</a>
+            <a href="clocks.html">World Clocks</a>
+            <a href="suggestions.html" class="active">Suggestions</a>
+        </div>
+
+        <h1 style="text-align: center; font-size: 40px;">Website Suggestions</h1>
+
+        <form id="suggestionForm">
+            <div class="row">
+                <div>
+                    <label for="userName"><b>Your Name</b></label><br>
+                    <input type="text" id="userName" placeholder="Enter your name" required>
+                </div>
+
+                <div>
+                    <label for="userEmail"><b>Your Email</b></label><br>
+                    <input type="email" id="userEmail" placeholder="Enter your email" required>
+                </div>
+
+                <div>
+                    <label for="category"><b>Topic</b></label><br>
+                    <select id="category">
+                        <option value="Timezone Converter">Timezone Converter</option>
+                        <option value="World Clocks">World Clocks</option>
+                        <option value="Add New City">Add New City</option>
+                        <option value="Website Design">Website Design</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div>
+                <label for="suggestionText"><b>Your Suggestion</b></label><br>
+                <textarea id="suggestionText" rows="5" placeholder="Write your suggestion about the website here..." required></textarea>
+            </div>
+
+            <div>
+                <button type="submit" id="submitButton"><b>submit suggestion</b></button>
+            </div>
+        </form>
+
+        <div class="result">
+            <h1>STATUS</h1>
+
+            <p id="suggestionResult"><i><u>fill out the form and click submit</u></i></p>
+        </div>
+
+    </div>
+
+    <script src="suggestions.js"></script>
+
+</body>
+</html>

@@ -4,8 +4,6 @@ const timeInput = document.getElementById("timeInput");
 const convertButton = document.getElementById("convertButton");
 const resultText = document.getElementById("resultText");
 
-
-
 convertButton.addEventListener("click", function () {
     console.log("click");
     
@@ -26,8 +24,6 @@ convertButton.addEventListener("click", function () {
     const hours = Number(parts[0]);
     const minutes = Number(parts[1]);
 
-
-
     
     // incorrect from time -> correct/adjusted karachi time -> correct "to region" time
     let moment = new Date(year, month - 1, day, hours, minutes); // took time for from but by default its in terms of karachi (system time)
@@ -44,7 +40,6 @@ convertButton.addEventListener("click", function () {
 
     resultText.textContent = toConverted; // replaces the result text by correct one
 
-    
     
     
 })
